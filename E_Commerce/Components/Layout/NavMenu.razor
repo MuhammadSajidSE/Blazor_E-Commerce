@@ -1,0 +1,61 @@
+﻿<nav class="navbar navbar-expand-lg" style="background-color: #87CEEB;">
+    <div class="container">
+        <a class="navbar-brand text-dark" href="/">MyApp</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto d-flex align-items-center">
+                <li class="nav-item px-2 d-flex align-items-center" style="display: none;">
+                    <NavLink class="nav-link text-dark"  Match="NavLinkMatch.All"></NavLink>
+                </li>
+                <li class="nav-item px-2 d-flex align-items-center">
+                    <NavLink class="nav-link text-dark" href="/" Match="NavLinkMatch.Prefix">Home</NavLink>
+                </li>
+                <li class="nav-item px-2 d-flex align-items-center">
+                    <NavLink class="nav-link text-dark" href="/stock" Match="NavLinkMatch.Prefix">Stock</NavLink>
+                </li>
+                <li class="nav-item px-2 d-flex align-items-center">
+                    <NavLink class="nav-link text-dark" href="/buying" Match="NavLinkMatch.Prefix">Buyer</NavLink>
+                </li>
+                <li class="nav-item px-2 d-flex align-items-center">
+                    <NavLink class="nav-link text-dark" href="/seller" Match="NavLinkMatch.Prefix">Sell</NavLink>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<style>
+    /* Reset ALL active states to have same styling */
+    .nav-link {
+        display: flex !important;
+        align-items: center !important;
+        padding: 0.5rem 1rem !important;
+        height: 100% !important;
+    }
+
+        /* Force all active states to look the same */
+        .nav-link.active {
+            background-color: transparent !important;
+            color: #000 !important;
+            font-weight: normal !important;
+            padding: 0.5rem 1rem !important;
+            position: static !important;
+            transform: none !important;
+            margin: 0 !important;
+        }
+
+    /* Ensure nav items don't shift when active */
+    .nav-item {
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+
+    /* Remove any Bootstrap transitions that might affect positioning */
+    .navbar-nav .nav-link {
+        transition: none !important;
+    }
+</style>

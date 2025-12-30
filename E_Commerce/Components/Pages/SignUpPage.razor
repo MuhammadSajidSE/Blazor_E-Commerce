@@ -1,0 +1,52 @@
+﻿@page "/SignUpPage"
+@rendermode InteractiveServer
+@inject NavigationManager navManager
+@inject IJSRuntime js
+
+<div class="container">
+    <div class="row">
+        <div class="col-5">
+            <h2>Sign Up</h2>
+            <form @onsubmit="SignUpUser" @onsubmit:preventDefault>
+                <div class="form-group mt-3">
+                    <label for="exampleInputEmail1">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Enter email" @bind="email">
+                </div>
+
+                <div class="form-group mt-3">
+                    <label for="exampleInputPassword1">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password" @bind="password">
+                </div>
+
+                <div class="form-group mt-3">
+                    <label for="roleSelect">Select Role</label>
+                    <select class="form-control" @bind="selectedRole">
+                        <option value="Seller">Seller</option>
+                        <option value="Customer">Customer</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary mt-3">Submit</button>
+                <button type="button" class="btn btn-secondary mt-3 ms-2" @onclick="GoToLogin">
+                    Go to Login
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+@code {
+    public string selectedRole { get; set; } = "Customer";
+    public string email { get; set; }
+    public string password { get; set; }
+
+    private async Task SignUpUser()
+    {
+        
+    }
+
+    private void GoToLogin()
+    {
+        navManager.NavigateTo("/Login");
+    }
+}

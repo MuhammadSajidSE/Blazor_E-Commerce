@@ -1,0 +1,30 @@
+﻿@inherits LayoutComponentBase
+
+<div class="page">
+    <NavMenu /> 
+    <main class="content">
+        @Body
+    </main>
+</div>
+
+<style>
+    .page > nav, .page > NavMenu {
+        display: flex;
+        justify-content: center; 
+        align-items: center; /* center vertically if needed */
+        height: 60px; /* adjust nav height as needed */
+        background-color: #f8f8f8; /* optional styling */
+        position: fixed; /* make nav stay at top */
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000; /* keep nav above content */
+    }
+
+    /* Push the main content below the nav */
+    .content {
+        margin-top: 60px; /* same as nav height */
+        padding: 20px; /* optional padding */
+    }
+
+</style>

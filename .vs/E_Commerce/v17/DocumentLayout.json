@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\models\\applicationuser .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\models\\applicationuser .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\pages\\signuppage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\pages\\signuppage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\wwwroot\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\wwwroot\\bootstrap\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\pages\\customer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\pages\\customer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\pages\\seller.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\pages\\seller.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\pages\\stock.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\pages\\stock.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|d:\\sajidinternship\\dotnet\\mvc\\blazor\\e_commerce\\e_commerce\\components\\pages\\buying.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E13CC3B6-730C-4C8E-9CB5-1F9D121D2BB0}|E_Commerce\\E_Commerce.csproj|solutionrelative:e_commerce\\components\\pages\\buying.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Pages\\Login.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Login.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Pages\\Login.razor",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:31:33.714Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "E_Commerce\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "E_Commerce\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:31:15.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationUser .cs",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Models\\ApplicationUser .cs",
+              "RelativeDocumentMoniker": "E_Commerce\\Models\\ApplicationUser .cs",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Models\\ApplicationUser .cs",
+              "RelativeToolTip": "E_Commerce\\Models\\ApplicationUser .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:29:52.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Routes.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Routes.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:43:51.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Pages\\Home.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:55:43.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\App.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\App.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\App.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:42:03.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SignUpPage.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\SignUpPage.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Pages\\SignUpPage.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\SignUpPage.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Pages\\SignUpPage.razor",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:31:56.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:30:54.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:34:59.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "app.css",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "E_Commerce\\wwwroot\\app.css",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\wwwroot\\app.css",
+              "RelativeToolTip": "E_Commerce\\wwwroot\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T11:07:20.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\_Imports.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\_Imports.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T11:21:42.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "E_Commerce\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "RelativeToolTip": "E_Commerce\\wwwroot\\bootstrap\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T11:12:14.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Seller.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Seller.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Pages\\Seller.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Seller.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Pages\\Seller.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:55:10.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Customer.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Customer.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Pages\\Customer.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Customer.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Pages\\Customer.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:32:51.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Stock.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Stock.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Pages\\Stock.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Stock.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Pages\\Stock.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:32:24.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Buying.razor",
+              "DocumentMoniker": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Buying.razor",
+              "RelativeDocumentMoniker": "E_Commerce\\Components\\Pages\\Buying.razor",
+              "ToolTip": "D:\\SajidInternship\\Dotnet\\MVC\\Blazor\\E_Commerce\\E_Commerce\\Components\\Pages\\Buying.razor",
+              "RelativeToolTip": "E_Commerce\\Components\\Pages\\Buying.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T10:33:04.245Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
